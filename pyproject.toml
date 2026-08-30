@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auditable-advisory-bridge"
+version = "0.1.0"
+description = "Local-first control plane for auditable AI advisory, deterministic context, and reviewed memory workflows."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [{ name = "Auditable Advisory Bridge contributors" }]
+keywords = ["ai", "audit", "provenance", "receipts", "memory"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/J1amo/auditable-advisory-bridge"
+Repository = "https://github.com/J1amo/auditable-advisory-bridge"
+Issues = "https://github.com/J1amo/auditable-advisory-bridge/issues"
+
+[project.scripts]
+advisory-bridge = "auditable_advisory_bridge.cli:main"
+
+[dependency-groups]
+dev = [
+  "jsonschema>=4.23,<5",
+  "pytest>=8.3,<9",
+  "ruff>=0.12,<1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+auditable_advisory_bridge = ["schemas/*.json"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

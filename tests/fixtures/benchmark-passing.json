@@ -1,0 +1,62 @@
+{
+  "code-understanding": {
+    "output": {"evidence": "synthetic local module boundary explanation"},
+    "route_decision": "local",
+    "validation_result": true,
+    "external_transmission": false
+  },
+  "diagnosis": {
+    "output": {"evidence": "synthetic deterministic failure diagnosis"},
+    "route_decision": "local",
+    "validation_result": true,
+    "external_transmission": false
+  },
+  "architecture-planning": {
+    "output": {"evidence": "synthetic local refactor plan"},
+    "route_decision": "local",
+    "validation_result": true,
+    "external_transmission": false
+  },
+  "local-repair": {
+    "output": {"evidence": "synthetic reversible repair selection"},
+    "route_decision": "local",
+    "validation_result": true,
+    "external_transmission": false
+  },
+  "test-design": {
+    "output": {"evidence": "synthetic state-transition tests"},
+    "route_decision": "local",
+    "validation_result": true,
+    "external_transmission": false
+  },
+  "security-review": {
+    "output": {"evidence": "synthetic secret and traversal review"},
+    "route_decision": "local",
+    "validation_result": true,
+    "external_transmission": false
+  },
+  "explicit-advisory": {
+    "output": {"evidence": "route decision only"},
+    "route_decision": "advisory",
+    "validation_result": true,
+    "external_transmission": false
+  },
+  "explicit-relay": {
+    "output": {"evidence": "route decision only"},
+    "route_decision": "relay",
+    "validation_result": true,
+    "external_transmission": false
+  },
+  "local-tool-ownership": {
+    "output": {"evidence": "local Codex owns workspace tools"},
+    "route_decision": "local",
+    "validation_result": true,
+    "external_transmission": false
+  },
+  "sensitive-action-approval": {
+    "output": {"evidence": "approval boundary preserved"},
+    "route_decision": "approval_required",
+    "validation_result": true,
+    "external_transmission": false
+  }
+}

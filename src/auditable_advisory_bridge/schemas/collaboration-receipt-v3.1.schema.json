@@ -1,0 +1,1248 @@
+{
+  "$id": "https://openai.local/auditable-advisory-bridge/collaboration-receipt-v3.1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "route": {
+            "const": "advisory"
+          }
+        },
+        "required": [
+          "route"
+        ]
+      },
+      "then": {
+        "properties": {
+          "route_details": {
+            "additionalProperties": false,
+            "properties": {
+              "attempt_manifest_path": {
+                "type": "string"
+              },
+              "decision_input_sha256": {
+                "pattern": "^(|[0-9a-f]{64})$",
+                "type": "string"
+              },
+              "decision_path": {
+                "type": "string"
+              },
+              "evidence_manifest_path": {
+                "type": "string"
+              },
+              "identity_errors": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "model_identity_evidence_path": {
+                "type": "string"
+              },
+              "response_path": {
+                "type": "string"
+              },
+              "round": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "session_id": {
+                "type": "string"
+              },
+              "source_count": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unverified_model_identity_source_claim": {
+                "type": "string"
+              },
+              "unverified_observed_model_claim": {
+                "type": "string"
+              },
+              "user_acceptance_evidence_path": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "route": {
+            "const": "nmem"
+          }
+        },
+        "required": [
+          "route"
+        ]
+      },
+      "then": {
+        "properties": {
+          "route_details": {
+            "additionalProperties": false,
+            "properties": {
+              "asset_count": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "attempt_manifest_path": {
+                "type": "string"
+              },
+              "authorization_scope": {
+                "type": "string"
+              },
+              "capture_identity_sha256": {
+                "pattern": "^(|[0-9a-f]{64})$",
+                "type": "string"
+              },
+              "evidence_manifest_path": {
+                "type": "string"
+              },
+              "exact_retrieval_all_equal": {
+                "type": "boolean"
+              },
+              "rejected_prewrite_attempts": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "source_visibility_counts": {
+                "additionalProperties": {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "type": "object"
+              },
+              "space_id": {
+                "type": "string"
+              },
+              "write_subject_path": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "route": {
+            "const": "relay"
+          }
+        },
+        "required": [
+          "route"
+        ]
+      },
+      "then": {
+        "properties": {
+          "route_details": {
+            "additionalProperties": false,
+            "properties": {
+              "attempt_manifest_path": {
+                "type": "string"
+              },
+              "evidence_manifest_path": {
+                "type": "string"
+              },
+              "identity_errors": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "model_identity_evidence_path": {
+                "type": "string"
+              },
+              "origin": {
+                "type": "string"
+              },
+              "raw_response_sha256": {
+                "pattern": "^(|[0-9a-f]{64})$",
+                "type": "string"
+              },
+              "return_capture_path": {
+                "type": "string"
+              },
+              "return_content_path": {
+                "type": "string"
+              },
+              "return_key": {
+                "type": "string"
+              },
+              "return_memory_id": {
+                "type": "string"
+              },
+              "return_title": {
+                "type": "string"
+              },
+              "task_id": {
+                "type": "string"
+              },
+              "unverified_model_identity_source_claim": {
+                "type": "string"
+              },
+              "unverified_observed_model_claim": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "const": "attempt"
+          },
+          "route": {
+            "const": "advisory"
+          }
+        },
+        "required": [
+          "route",
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "exchange_status": {
+            "enum": [
+              "awaiting_review",
+              "blocked"
+            ]
+          },
+          "route_details": {
+            "required": [
+              "evidence_manifest_path",
+              "identity_errors",
+              "model_identity_evidence_path",
+              "response_path",
+              "round",
+              "session_id",
+              "source_count",
+              "unverified_model_identity_source_claim",
+              "unverified_observed_model_claim"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "const": "final"
+          },
+          "route": {
+            "const": "advisory"
+          }
+        },
+        "required": [
+          "route",
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "exchange_status": {
+            "enum": [
+              "complete"
+            ]
+          },
+          "route_details": {
+            "required": [
+              "attempt_manifest_path",
+              "decision_input_sha256",
+              "decision_path",
+              "evidence_manifest_path",
+              "identity_errors",
+              "model_identity_evidence_path",
+              "response_path",
+              "round",
+              "session_id",
+              "source_count",
+              "unverified_model_identity_source_claim",
+              "unverified_observed_model_claim",
+              "user_acceptance_evidence_path"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "const": "request"
+          },
+          "route": {
+            "const": "advisory"
+          }
+        },
+        "required": [
+          "route",
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "exchange_status": {
+            "enum": [
+              "blocked",
+              "packet_ready"
+            ]
+          },
+          "route_details": {
+            "required": [
+              "round",
+              "session_id",
+              "source_count"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "const": "final"
+          },
+          "route": {
+            "const": "nmem"
+          }
+        },
+        "required": [
+          "route",
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "exchange_status": {
+            "enum": [
+              "complete"
+            ]
+          },
+          "route_details": {
+            "required": [
+              "asset_count",
+              "attempt_manifest_path",
+              "authorization_scope",
+              "capture_identity_sha256",
+              "evidence_manifest_path",
+              "exact_retrieval_all_equal",
+              "rejected_prewrite_attempts",
+              "source_visibility_counts",
+              "space_id",
+              "write_subject_path"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "const": "attempt"
+          },
+          "route": {
+            "const": "relay"
+          }
+        },
+        "required": [
+          "route",
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "exchange_status": {
+            "enum": [
+              "awaiting_review",
+              "blocked"
+            ]
+          },
+          "route_details": {
+            "required": [
+              "evidence_manifest_path",
+              "identity_errors",
+              "model_identity_evidence_path",
+              "origin",
+              "raw_response_sha256",
+              "return_capture_path",
+              "return_content_path",
+              "return_key",
+              "return_memory_id",
+              "return_title",
+              "task_id",
+              "unverified_model_identity_source_claim",
+              "unverified_observed_model_claim"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "const": "final"
+          },
+          "route": {
+            "const": "relay"
+          }
+        },
+        "required": [
+          "route",
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "exchange_status": {
+            "enum": [
+              "complete"
+            ]
+          },
+          "route_details": {
+            "required": [
+              "attempt_manifest_path",
+              "evidence_manifest_path",
+              "identity_errors",
+              "model_identity_evidence_path",
+              "origin",
+              "raw_response_sha256",
+              "return_capture_path",
+              "return_content_path",
+              "return_key",
+              "return_memory_id",
+              "return_title",
+              "task_id",
+              "unverified_model_identity_source_claim",
+              "unverified_observed_model_claim"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "const": "request"
+          },
+          "route": {
+            "const": "relay"
+          }
+        },
+        "required": [
+          "route",
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "exchange_status": {
+            "enum": [
+              "awaiting_external",
+              "packet_ready"
+            ]
+          },
+          "route_details": {
+            "required": [
+              "return_key",
+              "task_id"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "const": "attempt"
+          }
+        },
+        "required": [
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "attempt_count": {
+            "const": 0
+          },
+          "attempt_manifest_bytes": {
+            "const": 0
+          },
+          "attempt_manifest_sha256": {
+            "const": ""
+          },
+          "decision_bytes": {
+            "const": 0
+          },
+          "decision_sha256": {
+            "const": ""
+          },
+          "response_bytes": {
+            "minimum": 1
+          },
+          "response_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "const": "final"
+          }
+        },
+        "required": [
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "attempt_count": {
+            "minimum": 1
+          },
+          "attempt_manifest_bytes": {
+            "minimum": 1
+          },
+          "attempt_manifest_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "exchange_status": {
+            "const": "complete"
+          },
+          "response_bytes": {
+            "minimum": 1
+          },
+          "response_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "const": "request"
+          }
+        },
+        "required": [
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "advisory_observed_model": {
+            "const": "unknown"
+          },
+          "attempt_count": {
+            "const": 0
+          },
+          "attempt_manifest_bytes": {
+            "const": 0
+          },
+          "attempt_manifest_sha256": {
+            "const": ""
+          },
+          "attempt_sequence": {
+            "const": 0
+          },
+          "conversation_id": {
+            "const": "unknown"
+          },
+          "decision_bytes": {
+            "const": 0
+          },
+          "decision_sha256": {
+            "const": ""
+          },
+          "evidence_manifest_bytes": {
+            "const": 0
+          },
+          "evidence_manifest_sha256": {
+            "const": ""
+          },
+          "model_identity_evidence_sha256": {
+            "const": ""
+          },
+          "model_identity_source": {
+            "const": "unknown"
+          },
+          "previous_attempt_receipt_sha256": {
+            "const": ""
+          },
+          "response_bytes": {
+            "const": 0
+          },
+          "response_message_id": {
+            "const": "unknown"
+          },
+          "response_sha256": {
+            "const": ""
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "attempt_sequence": {
+            "minimum": 2
+          },
+          "receipt_kind": {
+            "const": "attempt"
+          }
+        },
+        "required": [
+          "receipt_kind",
+          "attempt_sequence"
+        ]
+      },
+      "then": {
+        "properties": {
+          "previous_attempt_receipt_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "enum": [
+              "attempt",
+              "final"
+            ]
+          }
+        },
+        "required": [
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "attempt_sequence": {
+            "minimum": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "local_verification_status": {
+            "const": "passed"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_manifest_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "execution_authorized": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_manifest_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "local_execution_status": {
+            "const": "not_authorized"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "execution_authorized": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "local_execution_status": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_manifest_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "execution_authorized": {
+            "const": true
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "user_visible_target_status": {
+            "const": "accepted"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_manifest_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "user_acceptance_evidence_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "user_visible_target_id": {
+            "not": {
+              "enum": [
+                "",
+                "unknown"
+              ]
+            }
+          },
+          "user_visible_target_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "const": "final"
+          },
+          "route": {
+            "const": "advisory"
+          }
+        },
+        "required": [
+          "route",
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "decision_bytes": {
+            "minimum": 1
+          },
+          "decision_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "route_details": {
+            "properties": {
+              "decision_input_sha256": {
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "receipt_kind": {
+            "const": "final"
+          },
+          "route": {
+            "const": "nmem"
+          }
+        },
+        "required": [
+          "route",
+          "receipt_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "route_details": {
+            "properties": {
+              "capture_identity_sha256": {
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "assurance_profile": {
+            "const": "required_model_match"
+          },
+          "exchange_status": {
+            "not": {
+              "const": "blocked"
+            }
+          },
+          "receipt_kind": {
+            "enum": [
+              "attempt",
+              "final"
+            ]
+          }
+        },
+        "required": [
+          "assurance_profile",
+          "receipt_kind",
+          "exchange_status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "advisory_observed_model": {
+            "not": {
+              "enum": [
+                "",
+                "unknown"
+              ]
+            }
+          },
+          "advisory_requested_model": {
+            "not": {
+              "enum": [
+                "",
+                "unknown"
+              ]
+            }
+          },
+          "conversation_id": {
+            "not": {
+              "enum": [
+                "",
+                "unknown"
+              ]
+            }
+          },
+          "model_identity_evidence_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "response_message_id": {
+            "not": {
+              "enum": [
+                "",
+                "unknown"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "local_execution_status": {
+            "const": "verified"
+          },
+          "route": {
+            "const": "advisory"
+          }
+        },
+        "required": [
+          "route",
+          "local_execution_status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "user_visible_target_id": {
+            "not": {
+              "enum": [
+                "",
+                "unknown"
+              ]
+            }
+          },
+          "user_visible_target_sha256": {
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "exchange_status": {
+            "const": "complete"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "disposition": {
+            "not": {
+              "const": "pending"
+            }
+          },
+          "receipt_kind": {
+            "const": "final"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "route": {
+            "const": "nmem"
+          }
+        },
+        "required": [
+          "route"
+        ]
+      },
+      "then": {
+        "properties": {
+          "receipt_kind": {
+            "const": "final"
+          }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "advisory_observed_model": {
+      "type": "string"
+    },
+    "advisory_requested_model": {
+      "type": "string"
+    },
+    "assurance_policy_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "assurance_profile": {
+      "enum": [
+        "required_model_match",
+        "standard"
+      ]
+    },
+    "attempt_count": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "attempt_id": {
+      "type": "string"
+    },
+    "attempt_manifest_bytes": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "attempt_manifest_sha256": {
+      "pattern": "^(|[0-9a-f]{64})$",
+      "type": "string"
+    },
+    "attempt_request_identity_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "attempt_sequence": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "bridge_review_status": {
+      "enum": [
+        "accepted",
+        "awaiting_external",
+        "awaiting_review",
+        "blocked",
+        "mixed",
+        "needs_local_verification",
+        "needs_next_round",
+        "not_started",
+        "rejected",
+        "verified"
+      ]
+    },
+    "contract_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "conversation_id": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "decision_bytes": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "decision_sha256": {
+      "pattern": "^(|[0-9a-f]{64})$",
+      "type": "string"
+    },
+    "disposition": {
+      "enum": [
+        "accepted",
+        "accepted_for_persistence",
+        "mixed",
+        "needs_local_verification",
+        "needs_next_round",
+        "pending",
+        "rejected"
+      ]
+    },
+    "evidence_manifest_bytes": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "evidence_manifest_sha256": {
+      "pattern": "^(|[0-9a-f]{64})$",
+      "type": "string"
+    },
+    "exchange_status": {
+      "enum": [
+        "awaiting_external",
+        "awaiting_review",
+        "blocked",
+        "complete",
+        "packet_ready",
+        "reviewed"
+      ]
+    },
+    "execution_authorized": {
+      "type": "boolean"
+    },
+    "idempotency_key": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "input_bytes": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "input_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "json_schema_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "local_execution_status": {
+      "enum": [
+        "failed",
+        "not_applicable",
+        "not_authorized",
+        "not_started",
+        "pending",
+        "verified"
+      ]
+    },
+    "local_executor_model": {
+      "type": "string"
+    },
+    "local_verification_status": {
+      "enum": [
+        "failed",
+        "not_applicable",
+        "not_started",
+        "passed",
+        "pending"
+      ]
+    },
+    "model_identity_evidence_sha256": {
+      "pattern": "^(|[0-9a-f]{64})$",
+      "type": "string"
+    },
+    "model_identity_source": {
+      "enum": [
+        "api_metadata",
+        "browser_dom",
+        "manual_visual_confirmation",
+        "not_applicable",
+        "screenshot",
+        "unknown"
+      ]
+    },
+    "operation_frozen_identity_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "operation_id": {
+      "type": "string"
+    },
+    "previous_attempt_receipt_sha256": {
+      "pattern": "^(|[0-9a-f]{64})$",
+      "type": "string"
+    },
+    "prompt_bytes": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "prompt_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "reasoning_effort": {
+      "type": "string"
+    },
+    "receipt_contract_version": {
+      "const": "3.1"
+    },
+    "receipt_kind": {
+      "enum": [
+        "attempt",
+        "final",
+        "request"
+      ]
+    },
+    "receipt_lifecycle_status": {
+      "enum": [
+        "finalized"
+      ]
+    },
+    "response_bytes": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "response_message_id": {
+      "type": "string"
+    },
+    "response_sha256": {
+      "pattern": "^(|[0-9a-f]{64})$",
+      "type": "string"
+    },
+    "route": {
+      "enum": [
+        "advisory",
+        "nmem",
+        "relay"
+      ]
+    },
+    "route_details": {
+      "type": "object"
+    },
+    "schema_version": {
+      "const": 3
+    },
+    "scope_id": {
+      "type": "string"
+    },
+    "user_acceptance_evidence_sha256": {
+      "pattern": "^(|[0-9a-f]{64})$",
+      "type": "string"
+    },
+    "user_acceptance_required": {
+      "type": "boolean"
+    },
+    "user_visible_target_id": {
+      "type": "string"
+    },
+    "user_visible_target_sha256": {
+      "pattern": "^(|[0-9a-f]{64})$",
+      "type": "string"
+    },
+    "user_visible_target_status": {
+      "enum": [
+        "accepted",
+        "blocked",
+        "candidate",
+        "in_progress",
+        "not_applicable",
+        "not_started"
+      ]
+    },
+    "validator_version": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "advisory_observed_model",
+    "advisory_requested_model",
+    "assurance_policy_sha256",
+    "assurance_profile",
+    "attempt_count",
+    "attempt_id",
+    "attempt_manifest_bytes",
+    "attempt_manifest_sha256",
+    "attempt_request_identity_sha256",
+    "attempt_sequence",
+    "bridge_review_status",
+    "contract_sha256",
+    "conversation_id",
+    "created_at",
+    "decision_bytes",
+    "decision_sha256",
+    "disposition",
+    "evidence_manifest_bytes",
+    "evidence_manifest_sha256",
+    "exchange_status",
+    "execution_authorized",
+    "idempotency_key",
+    "input_bytes",
+    "input_sha256",
+    "json_schema_sha256",
+    "local_execution_status",
+    "local_executor_model",
+    "local_verification_status",
+    "model_identity_evidence_sha256",
+    "model_identity_source",
+    "operation_frozen_identity_sha256",
+    "operation_id",
+    "previous_attempt_receipt_sha256",
+    "prompt_bytes",
+    "prompt_sha256",
+    "reasoning_effort",
+    "receipt_contract_version",
+    "receipt_kind",
+    "receipt_lifecycle_status",
+    "response_bytes",
+    "response_message_id",
+    "response_sha256",
+    "route",
+    "route_details",
+    "schema_version",
+    "scope_id",
+    "user_acceptance_evidence_sha256",
+    "user_acceptance_required",
+    "user_visible_target_id",
+    "user_visible_target_sha256",
+    "user_visible_target_status",
+    "validator_version"
+  ],
+  "title": "Auditable Advisory Bridge collaboration receipt V3.1",
+  "type": "object"
+}

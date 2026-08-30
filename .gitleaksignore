@@ -1,0 +1,7 @@
+# Exact synthetic turn-token fixtures in the locked upstream source snapshot.
+third_party/codex-chatgpt-web/tests/prompt-history-metadata.test.ts:generic-api-key:7
+third_party/codex-chatgpt-web/tests/prompt-contract.test.ts:generic-api-key:31
+third_party/codex-chatgpt-web/tests/prompt-contract.test.ts:generic-api-key:67
+third_party/codex-chatgpt-web/tests/prompt-contract.test.ts:generic-api-key:99
+third_party/codex-chatgpt-web/tests/prompt-contract.test.ts:generic-api-key:465
+third_party/codex-chatgpt-web/tests/prompt-contract.test.ts:generic-api-key:525

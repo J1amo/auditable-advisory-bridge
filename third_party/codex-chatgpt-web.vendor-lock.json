@@ -1,0 +1,1241 @@
+{
+  "files": [
+    {
+      "bytes": 279,
+      "mode": "100644",
+      "path": ".github/actionlint.yaml",
+      "sha256": "b9b945e14c1c530e18579d4feb10548bbdc4ae3710d097dbb6682378b8bffd81"
+    },
+    {
+      "bytes": 3090,
+      "mode": "100644",
+      "path": ".github/workflows/ci.yml",
+      "sha256": "d1928e9a8aeeee11ac679bba42a0c764f38d1edf5f4eedff566bee6d0a532e97"
+    },
+    {
+      "bytes": 7193,
+      "mode": "100644",
+      "path": ".github/workflows/release.yml",
+      "sha256": "f2ff6e7ab18eaf601fbd7c3c9dc5467cb925271e4d2a8d10b257c8a44c2036e2"
+    },
+    {
+      "bytes": 184,
+      "mode": "100644",
+      "path": ".gitignore",
+      "sha256": "dd1c9c1c68ac1f5a6c8a804175ca9470150a7d06fd0d59a125bacd1de3b6f2f0"
+    },
+    {
+      "bytes": 2605,
+      "mode": "100644",
+      "path": "CONTRIBUTING.md",
+      "sha256": "0d95166aaf76e6e6825f96771ca0716f348149241aa160e4f151a4bfc86d493e"
+    },
+    {
+      "bytes": 1087,
+      "mode": "100644",
+      "path": "LICENSE",
+      "sha256": "d8b06e8d802722749b8f09e4ed1f2439fde0995a09b7e47c65dca3cc54d43d6e"
+    },
+    {
+      "bytes": 5377,
+      "mode": "100644",
+      "path": "LICENSES/Bun-1.4.0.md",
+      "sha256": "2cb858b2db8fc793bca2093489c5bc8eee615d002cc4924254904044c27a0afa"
+    },
+    {
+      "bytes": 26607,
+      "mode": "100644",
+      "path": "LICENSES/libnotify-0.8.7-LGPL-2.1.md",
+      "sha256": "fb293dcf753752a80c7bec86cd406b53c55b086c1f1bbf71425ce437ea3f1e4c"
+    },
+    {
+      "bytes": 1078,
+      "mode": "100644",
+      "path": "LICENSES/tiktoken-MIT.txt",
+      "sha256": "418cb499b436128d653d79941333a5437b7be2ea9213dcc2f04d15d5d2c51d86"
+    },
+    {
+      "bytes": 13442,
+      "mode": "100644",
+      "path": "README.md",
+      "sha256": "3cd60031902ce2f0f1b93a534a1d592565d07f1c396adc5713aee18e6b789cc6"
+    },
+    {
+      "bytes": 13512,
+      "mode": "100644",
+      "path": "README.zh-CN.md",
+      "sha256": "d5a964bc2d9ae8fbd70ade754f86469b25aefec2b6a9a79de0283015ea1d1e29"
+    },
+    {
+      "bytes": 1349,
+      "mode": "100644",
+      "path": "SECURITY.md",
+      "sha256": "0dec44022ac0ed56e6a9bee583c57ade9258ace0290c25157b82f9d30e5190cd"
+    },
+    {
+      "bytes": 5829366,
+      "mode": "100644",
+      "path": "assets/demo.gif",
+      "sha256": "3b8cda5caaac1e971b52e32ec69ea8d8e56e3bf1cba40a08c9a273eff2256012"
+    },
+    {
+      "bytes": 22211,
+      "mode": "100644",
+      "path": "bun.lock",
+      "sha256": "029ef6e492504da4c0cebdb67ea255dd13ab6b4c9d4fde584a733e1f3819b8d5"
+    },
+    {
+      "bytes": 12967,
+      "mode": "100644",
+      "path": "docs/architecture.md",
+      "sha256": "0719d720974c5057dab3779c0fc39cd52e246ed202ecf3db82a5bf3595879208"
+    },
+    {
+      "bytes": 9236,
+      "mode": "100644",
+      "path": "docs/dev-chat.md",
+      "sha256": "659fc394f3925dc3a4dbd21b7fce1002e612d823accbc619b68e50546e7bf5b5"
+    },
+    {
+      "bytes": 3346,
+      "mode": "100644",
+      "path": "docs/release-validation.md",
+      "sha256": "3909527208345109803581068f3fdd78dce78936ed9a624436c741718ba6e18c"
+    },
+    {
+      "bytes": 6130,
+      "mode": "100644",
+      "path": "docs/security-model.md",
+      "sha256": "7a2574000c1593faf5abe2553e60d6452f40d14724601ed08a1cdd1d17f8c41e"
+    },
+    {
+      "bytes": 270622,
+      "mode": "100644",
+      "path": "launcher/assets/icon.ico",
+      "sha256": "8e4a7dc5bf546e8b281bc4be5d84617230c1ae9ab17ecf39779ba1a031b4d975"
+    },
+    {
+      "bytes": 414023,
+      "mode": "100644",
+      "path": "launcher/assets/icon.png",
+      "sha256": "1bf7e630e29c393283d966d12903ee6a637b6fef3d3876a393006b0598e8336c"
+    },
+    {
+      "bytes": 2750,
+      "mode": "100644",
+      "path": "launcher/assets/icon.svg",
+      "sha256": "e1c9b0a2eb7c8399f84b25a9f27cf4d12729374f276cce405ab711b3c9e92f0a"
+    },
+    {
+      "bytes": 3295,
+      "mode": "100755",
+      "path": "launcher/assets/linux-appimage-runner.sh",
+      "sha256": "ff370085dcbc714c03299a4a06aec011299598326bf37ed3c6c4b9bf5572c391"
+    },
+    {
+      "bytes": 1067,
+      "mode": "100644",
+      "path": "launcher/assets/mcp-mark.svg",
+      "sha256": "75b007e05880de1648832e86695d7b02b5e92746fa9a3c51f622cbba56137afb"
+    },
+    {
+      "bytes": 90670,
+      "mode": "100644",
+      "path": "launcher/bun.lock",
+      "sha256": "14d05c8ba0a59210ff8370bf878b8d409e6a6fe66e31294593d6851d268416ee"
+    },
+    {
+      "bytes": 1491,
+      "mode": "100644",
+      "path": "launcher/electron/atomic-file.cjs",
+      "sha256": "a2c00c98f3cdb1e7236d218df750c8256a6e10e56d7b14cec5fb37ca7b5af35f"
+    },
+    {
+      "bytes": 3204,
+      "mode": "100644",
+      "path": "launcher/electron/autostart.cjs",
+      "sha256": "fbd1e62683342c265f4907e781aff8805d76515b6777792575b14df267b635e8"
+    },
+    {
+      "bytes": 6362,
+      "mode": "100644",
+      "path": "launcher/electron/browser-helper-verifier.cjs",
+      "sha256": "59350297769dab51c7689a2d5e56f701b9d2a9c0d9b23ab978ffe82b0ddc7354"
+    },
+    {
+      "bytes": 70086,
+      "mode": "100644",
+      "path": "launcher/electron/browser-host.cjs",
+      "sha256": "99213ce43e72781c671116b6cd3aedf81db813c176d53a6147156266a975fa32"
+    },
+    {
+      "bytes": 2509,
+      "mode": "100644",
+      "path": "launcher/electron/browser-state.cjs",
+      "sha256": "3f57d12f359fb99046cdbc857e4265fdde443cf35565db3fdbdb557da6919cc0"
+    },
+    {
+      "bytes": 1680,
+      "mode": "100644",
+      "path": "launcher/electron/connector-identity.cjs",
+      "sha256": "d34e250f5514cac4aaa3e32e6f0ade086478892c78eae1e884a57759be41e0d7"
+    },
+    {
+      "bytes": 8266,
+      "mode": "100644",
+      "path": "launcher/electron/control-server.cjs",
+      "sha256": "640137c41b959472afc15e6652db88d977a7a84b5f51a21af6c7ffd5a9ae6f17"
+    },
+    {
+      "bytes": 7390,
+      "mode": "100644",
+      "path": "launcher/electron/logging.cjs",
+      "sha256": "53cb9ab981b5daba6cb7e56dcceae9769564738cfab36d06fd378cf340a65a39"
+    },
+    {
+      "bytes": 41896,
+      "mode": "100644",
+      "path": "launcher/electron/main.cjs",
+      "sha256": "28045eed72b318c7c98a4a8b4af7c43c57e9face316bfd1b226a4467e9a32115"
+    },
+    {
+      "bytes": 3307,
+      "mode": "100644",
+      "path": "launcher/electron/preload.cjs",
+      "sha256": "ebe65f843f5257fa88d01acd4f852264102264f48f45095a6f2031ef638f2e08"
+    },
+    {
+      "bytes": 1907,
+      "mode": "100644",
+      "path": "launcher/electron/process-tree.cjs",
+      "sha256": "750c0e7e89aa562c8ac6b28eba5649f0f5140a7e88262551dbc62d0176372aa1"
+    },
+    {
+      "bytes": 2293,
+      "mode": "100644",
+      "path": "launcher/electron/profile.cjs",
+      "sha256": "a3a5358d4ce228820e52cc579e359d1f3cfdc29f8a1a726e95f9e20377b314d6"
+    },
+    {
+      "bytes": 534,
+      "mode": "100644",
+      "path": "launcher/electron/retained-turn-release.cjs",
+      "sha256": "6d161d413140962de07ccebde7f7719a4a115141d911f9529d7e608c3058dfca"
+    },
+    {
+      "bytes": 2295,
+      "mode": "100644",
+      "path": "launcher/electron/runtime-command.cjs",
+      "sha256": "b08d4ccd30460471599df5873af5d9a3123bb58e725f42389b691321d73652b2"
+    },
+    {
+      "bytes": 4181,
+      "mode": "100644",
+      "path": "launcher/electron/runtime-install.cjs",
+      "sha256": "bdcf6fb579b023bd0de4f761be5b416ef1f7f6787ba33c12356980e67048480a"
+    },
+    {
+      "bytes": 74198,
+      "mode": "100644",
+      "path": "launcher/electron/runtime-supervisor.cjs",
+      "sha256": "50357799e595472e182186961036be68aedd1d6ecab4a40861e807a6e7a0ffd2"
+    },
+    {
+      "bytes": 42451,
+      "mode": "100644",
+      "path": "launcher/electron/runtime.cjs",
+      "sha256": "3b51c7a7c4ed14300f09420053b98e48bf8e37708afb38145ec63f8272756573"
+    },
+    {
+      "bytes": 3899,
+      "mode": "100644",
+      "path": "launcher/electron/state.cjs",
+      "sha256": "b5bc21add5792cda306da43b1b0d8f71b204d606ecc413bc15d592f6e656e9f7"
+    },
+    {
+      "bytes": 5708,
+      "mode": "100644",
+      "path": "launcher/electron/update-worker.cjs",
+      "sha256": "faa240cace42a6bac39217b4cc62f15a820b2e201805153232fd678b741b08f9"
+    },
+    {
+      "bytes": 13846,
+      "mode": "100644",
+      "path": "launcher/electron/update.cjs",
+      "sha256": "1ae6485a662b73e6b1ed1687089a6953d1bb2d60ab7cbdc840d907a92be84940"
+    },
+    {
+      "bytes": 3145,
+      "mode": "100644",
+      "path": "launcher/electron/window-state.cjs",
+      "sha256": "8e1af9bba2e018149110a5241b504f28ccc218b149be90a14299a5b604f5c338"
+    },
+    {
+      "bytes": 624,
+      "mode": "100644",
+      "path": "launcher/index.html",
+      "sha256": "39f6b258b74bacaeb0a510f7c444b31faa55c52eb25140d1b8a3380f4ddf7b75"
+    },
+    {
+      "bytes": 2602,
+      "mode": "100644",
+      "path": "launcher/package.json",
+      "sha256": "3d33f6265b1a1d5d540d4a7131ca6682dd45fec2a27339869d06db86920fabe1"
+    },
+    {
+      "bytes": 2117,
+      "mode": "100644",
+      "path": "launcher/scripts/dev.cjs",
+      "sha256": "faf12644013a13441e0fe88e200a0ff193f864de9a69898286a0dfdd9f366b75"
+    },
+    {
+      "bytes": 2783,
+      "mode": "100644",
+      "path": "launcher/scripts/package.cjs",
+      "sha256": "47301c1c7af21ce61ec51e62683ebe7051d4001676959186e06c9378fcf1aee8"
+    },
+    {
+      "bytes": 3602,
+      "mode": "100644",
+      "path": "launcher/scripts/prepare-linux-appimage-tools.cjs",
+      "sha256": "607a631de55f1c95dab5efd41f2b6c58273c85d8bf69b804d42c922c0b85b933"
+    },
+    {
+      "bytes": 1122,
+      "mode": "100644",
+      "path": "launcher/scripts/prepare-runtime.cjs",
+      "sha256": "a5c9e71e4e42ba8dd6418feb498f462945ef8ff7d6d8ed203231c5ee13290e22"
+    },
+    {
+      "bytes": 1827,
+      "mode": "100755",
+      "path": "launcher/scripts/smoke-linux-appimage-symbols.sh",
+      "sha256": "c544868330cf76f40596e1ebe4658b975200c9a6802bfc1ffda399f266f19a03"
+    },
+    {
+      "bytes": 5546,
+      "mode": "100644",
+      "path": "launcher/scripts/smoke-package.cjs",
+      "sha256": "8645314af1f63f44daed63b61eded0e0da1c492e05494d8377ad66cb9a321fe5"
+    },
+    {
+      "bytes": 63964,
+      "mode": "100644",
+      "path": "launcher/src/App.tsx",
+      "sha256": "8c9a540e252d5034a756c39ae49919399068312e0c4c5ab270da170b2797778a"
+    },
+    {
+      "bytes": 1187553,
+      "mode": "100644",
+      "path": "launcher/src/assets/mcp-connect-connector.gif",
+      "sha256": "125ed1e66b77c088dc44f52f0e728833dcbcf6396d1dac0b745a6876f52c6b30"
+    },
+    {
+      "bytes": 2704422,
+      "mode": "100644",
+      "path": "launcher/src/assets/mcp-create-tunnel.gif",
+      "sha256": "e9461ca6191a959f749cf0ec2eb4a646f051af08e5dd06caa6e26d888dee7390"
+    },
+    {
+      "bytes": 17983,
+      "mode": "100644",
+      "path": "launcher/src/i18n.ts",
+      "sha256": "6dc6c371cd57023e2d79371c3cf554c0c8d72f2e4a58928fe2be59833bf21098"
+    },
+    {
+      "bytes": 4055,
+      "mode": "100644",
+      "path": "launcher/src/icons.tsx",
+      "sha256": "1a124f8681568577e99804378193d664bdd2138a102a86b3590ee2a51bab9c15"
+    },
+    {
+      "bytes": 265,
+      "mode": "100644",
+      "path": "launcher/src/main.tsx",
+      "sha256": "13a70b435b226a5356e623b0d2980a1582cb426b310e084245dbf29b1be080f5"
+    },
+    {
+      "bytes": 42291,
+      "mode": "100644",
+      "path": "launcher/src/styles.css",
+      "sha256": "cd3636be04edbe32aa709ed6a15dbd6cb57505ac47adfd06bcde466e5641c431"
+    },
+    {
+      "bytes": 2469,
+      "mode": "100644",
+      "path": "launcher/src/tokens.css",
+      "sha256": "f06acbcd77237492419be5cf398cd6de5f14ad14a53e454f11f3dda76ff3ca00"
+    },
+    {
+      "bytes": 5450,
+      "mode": "100644",
+      "path": "launcher/src/types.ts",
+      "sha256": "9559089fd54751a8693dffde6e799a2deb4b2b5c95ffd7f2fc13c24694f52ab1"
+    },
+    {
+      "bytes": 1833,
+      "mode": "100644",
+      "path": "launcher/tests/atomic-file.test.cjs",
+      "sha256": "30415b7e984537ef1b9ff90cb4dce5cfc5ff749964e3176a8507ebe8af8e92f6"
+    },
+    {
+      "bytes": 2684,
+      "mode": "100644",
+      "path": "launcher/tests/browser-helper-verifier.test.cjs",
+      "sha256": "4c320baf0a9feaf081edb49d521ec32f923d429f7dd8bbd97dd175f70485c5ed"
+    },
+    {
+      "bytes": 61702,
+      "mode": "100644",
+      "path": "launcher/tests/browser-host.test.cjs",
+      "sha256": "75341bb4db6db03436f7037a83a9fba964cdebe914c6bf418691f904376faa20"
+    },
+    {
+      "bytes": 8118,
+      "mode": "100644",
+      "path": "launcher/tests/control-server.test.cjs",
+      "sha256": "0c0bd41640a984cb929207d140509fa939d59422a32c6ed66fd0a33306cb7a1a"
+    },
+    {
+      "bytes": 4800,
+      "mode": "100644",
+      "path": "launcher/tests/logging.test.cjs",
+      "sha256": "b61ebbf1305725d84971f0bfd473c92e5e7a6cee1ce7fe7908c3b0884695794f"
+    },
+    {
+      "bytes": 12884,
+      "mode": "100644",
+      "path": "launcher/tests/packaging-contract.test.cjs",
+      "sha256": "6a2e5531b7447d6e07169f8c160bf96892cc9829e6edef9d6c1794ffd282fb7b"
+    },
+    {
+      "bytes": 2557,
+      "mode": "100644",
+      "path": "launcher/tests/profile.test.cjs",
+      "sha256": "67462a2f09180cc482412135994553f5ebaa1f0d7b20bad8e1b80891e55c3f3b"
+    },
+    {
+      "bytes": 11100,
+      "mode": "100644",
+      "path": "launcher/tests/renderer-wiring.test.cjs",
+      "sha256": "204f1c74a47c4e637ac0716ac0a9d844989d498ba153aa2854d1fce5ab949e34"
+    },
+    {
+      "bytes": 36560,
+      "mode": "100644",
+      "path": "launcher/tests/runtime-host.test.cjs",
+      "sha256": "5168d06cf7cd0db16f1a845210ae8b5366ad12a62c60ba6ad74c7beb1ed87d51"
+    },
+    {
+      "bytes": 5130,
+      "mode": "100644",
+      "path": "launcher/tests/runtime-install.test.cjs",
+      "sha256": "1ae45af95677a43ffb1ca813f5f56c4b13001f429b866cd7fece109988c10eff"
+    },
+    {
+      "bytes": 67039,
+      "mode": "100644",
+      "path": "launcher/tests/runtime-supervisor.test.cjs",
+      "sha256": "3451039abfe5ba17cbc425737626f02f5a8b6695d53ea20aa89aba5b170ddc84"
+    },
+    {
+      "bytes": 4092,
+      "mode": "100644",
+      "path": "launcher/tests/state.test.cjs",
+      "sha256": "ee35651f3746ef741aef829b8de11f9004af8d76077db58bbae410a6fd9cfe10"
+    },
+    {
+      "bytes": 10498,
+      "mode": "100644",
+      "path": "launcher/tests/update.test.cjs",
+      "sha256": "d0d6937ff6d441f490c8294e311699d8ef7e709c1692d059b14c1568f3797988"
+    },
+    {
+      "bytes": 1999,
+      "mode": "100644",
+      "path": "launcher/tests/window-state.test.cjs",
+      "sha256": "ca25d18a859d9eb08797c875eccd2611a828fb08dc5b6b88b1de9999cdf80dde"
+    },
+    {
+      "bytes": 507,
+      "mode": "100644",
+      "path": "launcher/tsconfig.json",
+      "sha256": "20a936e14228ab8ea4d2899ae3004096da5d2fd8ffd1f74368d826d53b04fed0"
+    },
+    {
+      "bytes": 416,
+      "mode": "100644",
+      "path": "launcher/vite.config.ts",
+      "sha256": "ef56e64d250eafc59e1a8b06e5e0f640da1adabfa0f1654d63fd6e999cfdb075"
+    },
+    {
+      "bytes": 2813,
+      "mode": "100644",
+      "path": "package.json",
+      "sha256": "e403cc61d042ea54ff46a053d8c3ba3d811dad15ad7fd210b2f3e72c84b4cdf3"
+    },
+    {
+      "bytes": 848,
+      "mode": "100644",
+      "path": "scripts/build-browser-helper.ts",
+      "sha256": "089669c9655532d180d9b9e696d3a45dfe96001dfed8fcf70cc94f4209809eb6"
+    },
+    {
+      "bytes": 5333,
+      "mode": "100644",
+      "path": "scripts/build-runtime-bundle.ts",
+      "sha256": "c917ae99b9c60cb110b44b0ec10ae136500dec972cf3b2766f468d503c6178d7"
+    },
+    {
+      "bytes": 2598,
+      "mode": "100644",
+      "path": "scripts/check-version.ts",
+      "sha256": "28a18f09a66bde57f583e6cc6bcc89035a0f89143d537fc4fb510dda961ab700"
+    },
+    {
+      "bytes": 271,
+      "mode": "100644",
+      "path": "scripts/clean.ts",
+      "sha256": "100066a30f25c5cf6904c3d3f1f2e0e3a81e4d40182d648533fa0170a93cb2f6"
+    },
+    {
+      "bytes": 4752,
+      "mode": "100644",
+      "path": "scripts/generate-third-party-notices.ts",
+      "sha256": "b916a603f27ec73ca503d6ba1cdf54f0d0282ae3bcb34702456fa9af672787cb"
+    },
+    {
+      "bytes": 3919,
+      "mode": "100644",
+      "path": "scripts/install-launcher.ps1",
+      "sha256": "117ab8e5bfba36d3f611e9294355afe70936a536bf3305d4fe563edab7c40a71"
+    },
+    {
+      "bytes": 6702,
+      "mode": "100755",
+      "path": "scripts/install-launcher.sh",
+      "sha256": "0b9aa4e4bd4368ab040ad452a9d2bef4ecff31df4d80bc656cdd22bf03fd1154"
+    },
+    {
+      "bytes": 2997,
+      "mode": "100755",
+      "path": "scripts/install.sh",
+      "sha256": "c82e0483d89ee2c025927db465077a0d5e01745d7906688e3f4de12a113ebf8c"
+    },
+    {
+      "bytes": 1991,
+      "mode": "100755",
+      "path": "scripts/prepare-linux-libnotify.sh",
+      "sha256": "475b508e1a491c32f958fecc793dd429dcdb9ce26117eddb154baa5c3789d595"
+    },
+    {
+      "bytes": 1777,
+      "mode": "100644",
+      "path": "scripts/prepare-windows-baseline-bun.ps1",
+      "sha256": "ffd1a068ef244074335dfbf3b4d29c54fea1bb76b5cbd80fe00e769f2069bbb2"
+    },
+    {
+      "bytes": 4295,
+      "mode": "100644",
+      "path": "scripts/smoke-codex-cancel.ts",
+      "sha256": "5c0d49731216fda9c6eb05a9ab64402cd8f27b43567ab3dca2547995a5783790"
+    },
+    {
+      "bytes": 4492,
+      "mode": "100644",
+      "path": "scripts/smoke-codex-catalog.ts",
+      "sha256": "5f417d4b7b034d3cf89064368bf2f03ded0f90afb89cb8ff4bd1cd0ca8d7137f"
+    },
+    {
+      "bytes": 15832,
+      "mode": "100644",
+      "path": "scripts/smoke-codex-subagents.ts",
+      "sha256": "05006e5b4961a7e238e71987fdf5be992c241dd4a86047bbfcdb73c03e9f8e74"
+    },
+    {
+      "bytes": 8638,
+      "mode": "100644",
+      "path": "scripts/smoke-codex-web-subagents.ts",
+      "sha256": "e8a2180f536e1086361448abe828a8448c70d0e780eed60f5ed6ff3c32d7c225"
+    },
+    {
+      "bytes": 8069,
+      "mode": "100644",
+      "path": "scripts/smoke-release.ts",
+      "sha256": "691c404f23813a22f9b1192c55891357b5e580eb0a5a768c01d1232948482d4f"
+    },
+    {
+      "bytes": 736,
+      "mode": "100644",
+      "path": "scripts/start-launcher.ts",
+      "sha256": "6c08c2ee404640f3894a11a780a68933b5d38b18a1c7906f6ee28a7e0487d5d3"
+    },
+    {
+      "bytes": 1298,
+      "mode": "100644",
+      "path": "scripts/verify.ts",
+      "sha256": "dc183141d1e488cff4827f86c2e599d9e083db5704e85f1de62951aa555181ba"
+    },
+    {
+      "bytes": 419,
+      "mode": "100644",
+      "path": "src/adapters/base.ts",
+      "sha256": "8441cdd6621d8fcd700383a07c01a234029b3adea854fc6f79119bdcc58ea4f2"
+    },
+    {
+      "bytes": 1586,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/adapter-error.ts",
+      "sha256": "d275fabd5096c5f7ae22b98bd610a56b31f4000410663634f333ec1cce14290b"
+    },
+    {
+      "bytes": 15049,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/browser-helper-main.ts",
+      "sha256": "1ccc4b753a317e7ea9232ad442c4c5fb7073fb0a76a6b459a040411c59395da2"
+    },
+    {
+      "bytes": 951,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/browser-helper-prompt-selection.ts",
+      "sha256": "72e0293b5aad62d99525e3e8552f5ddc1b702dab8520837a2128ea5e4dc6a96f"
+    },
+    {
+      "bytes": 157707,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/browser-worker.ts",
+      "sha256": "e0f09d6fd3104564a888287f7848f3e5f045b78bf43fc7cb0965e4e3b92b1f6c"
+    },
+    {
+      "bytes": 9649,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/compaction-handoff.ts",
+      "sha256": "0876064a9626c48ee2b206c89127b4267944a0a82addbc1f27784dadcbfbb2fe"
+    },
+    {
+      "bytes": 5515,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/compaction-transaction.ts",
+      "sha256": "f391d1fc43aee6a9dba17ceb10ac52f081481f9b5ae5d87f692085f3a48db77a"
+    },
+    {
+      "bytes": 281,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/concurrency.ts",
+      "sha256": "11b393a9a63d11f059ee8941a363640fa4266830e1227c5ef8e9800e08d01782"
+    },
+    {
+      "bytes": 2328,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/conversation-key.ts",
+      "sha256": "ef40a1de4a62c5d28bcb89a29aa7a831a4fcc6658ae4edb7959e833c0c7d172f"
+    },
+    {
+      "bytes": 26425,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/environment.ts",
+      "sha256": "31630331b9509e740e8a659998fe3fc97ee05d5c5de25dd1e0d459a1382e975f"
+    },
+    {
+      "bytes": 40334,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/index.ts",
+      "sha256": "f033a8aceaadd023cddad01276fd6cfb8bd4599bda475ba8a819e5164192f242"
+    },
+    {
+      "bytes": 2937,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/input-tokens.ts",
+      "sha256": "cf4cdd368be85e8b86e3635e7bbc59e5163a17a04698329955d574c6b590fb18"
+    },
+    {
+      "bytes": 20797,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/launcher-helper-client.ts",
+      "sha256": "9ed7cb5513cd5a799799ac17cd8cb0896f88b0a85b303fce501f1b25b9f94f14"
+    },
+    {
+      "bytes": 10878,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/markdown.ts",
+      "sha256": "642f83dea381788bec0296c72ab8f1ece08ead5dc32b149d94ecf57b3469d2b5"
+    },
+    {
+      "bytes": 782,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/mcp-main.ts",
+      "sha256": "b84f53656ab0b79ce0a6a12f279ff11a94a84191c635083a3a41f3de29eb1360"
+    },
+    {
+      "bytes": 21285,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/mcp-server.ts",
+      "sha256": "5618b4bc873397a58b882cd33a6d0ac00a21a5814c5d7ba1028a0dc7d7a883cd"
+    },
+    {
+      "bytes": 2587,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/model.ts",
+      "sha256": "5672d0fe3c0a85dde496a07725dfe53c767c39c7fbc1fe61297cc23a57685e81"
+    },
+    {
+      "bytes": 2926,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/native-compaction-control.ts",
+      "sha256": "b2b3cfd51520340ce5f84cba2914a909768215919ee60311b0200121ecdaf4b5"
+    },
+    {
+      "bytes": 1193,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/process-line-writer.ts",
+      "sha256": "727b115fc87663fdf476ec5af6fbb4763093d14da706780b9067dc180c0af91d"
+    },
+    {
+      "bytes": 27815,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/prompt.ts",
+      "sha256": "12fa5ff137ead0f8c0703efde8f581fc8aea4f0f7f27b0a665a6f53806856a23"
+    },
+    {
+      "bytes": 2346,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/retry-policy.ts",
+      "sha256": "485d0a92d10c103478ce855e36f5a945fae07bf5384ad0515540c8130ee8e3ec"
+    },
+    {
+      "bytes": 15766,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/rolling-checkpoint.ts",
+      "sha256": "6e8e624f555cd42f1a5e32ab222b8494d1bdccf5f6e503e9557548845f283365"
+    },
+    {
+      "bytes": 8519,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/thread-environment.ts",
+      "sha256": "edebed45d92c218b2d6e5eb4908249c365bf3ae474c9d245d66dfc833426e954"
+    },
+    {
+      "bytes": 35246,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/turn-broker.ts",
+      "sha256": "fd64addf2401ea1f2de700d60adb6636d69bdae8bf4006f865a9f9737a8c203e"
+    },
+    {
+      "bytes": 23252,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/turn-execution.ts",
+      "sha256": "233f99ec15f45de42e8527f44f819e109a8f2417718765ad3857c671c3882418"
+    },
+    {
+      "bytes": 3938,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/turn-progress.ts",
+      "sha256": "65f4a6bf6caca153ecef4f02c43e71f64dc679eeeaea3eb7ae69216da50bf923"
+    },
+    {
+      "bytes": 4253,
+      "mode": "100644",
+      "path": "src/adapters/chatgpt-web/usage.ts",
+      "sha256": "6454487c9c8a913ef7df9df6f7cdcd165dcd5de1606191adef4201385c15882b"
+    },
+    {
+      "bytes": 416,
+      "mode": "100644",
+      "path": "src/adapters/image.ts",
+      "sha256": "daabf37ff2147c319020e5675743e0ef1c8757bf29bb451a255f171a6ed471fb"
+    },
+    {
+      "bytes": 48017,
+      "mode": "100644",
+      "path": "src/bridge.ts",
+      "sha256": "7f7aa19e2815a3c67d4776173426ef82c0724f6aedb0e700a3847bff0714728a"
+    },
+    {
+      "bytes": 7594,
+      "mode": "100644",
+      "path": "src/browser-login.ts",
+      "sha256": "b3e5b16d0caba745aa665a904b365b142db09ea7f9e41311ecb42aec5dc79d07"
+    },
+    {
+      "bytes": 7153,
+      "mode": "100644",
+      "path": "src/chatgpt-session.ts",
+      "sha256": "49dfac068a719e598ccf702e00b42ba54c1c7ac14b1f869920c631e75730f060"
+    },
+    {
+      "bytes": 10442,
+      "mode": "100644",
+      "path": "src/chatgpt-web-models.ts",
+      "sha256": "c949277ea51d25f7d4d7166270e8ca11205d75087c02d5c5ec6480a345629fc7"
+    },
+    {
+      "bytes": 19774,
+      "mode": "100644",
+      "path": "src/cli.ts",
+      "sha256": "31f69b038d75d9e7dd8bbd25acfd79420d2b21f41fcad3564a7415e12d2ac30d"
+    },
+    {
+      "bytes": 22052,
+      "mode": "100644",
+      "path": "src/codex-integration-document.ts",
+      "sha256": "3ca2557cfbec1573fee9f5d399f521d8497883ed2e76b240fd58128a649b7778"
+    },
+    {
+      "bytes": 5929,
+      "mode": "100644",
+      "path": "src/codex-integration-journal.ts",
+      "sha256": "c0d95d1ff8373263db9eb8925ffd67b2dc29cf3e2ae5a5b17df1ff415f7813c0"
+    },
+    {
+      "bytes": 17392,
+      "mode": "100644",
+      "path": "src/codex-integration-route.ts",
+      "sha256": "bb55d021c8100b6050e3077ca2bcd1f6aa69d33c19305296056c401ec1b1f168"
+    },
+    {
+      "bytes": 8321,
+      "mode": "100644",
+      "path": "src/codex-integration-shared.ts",
+      "sha256": "f6ab1dbf7d814e29ba8d45d0a40e799d8acd7e33c952513f2604d9a2db2bad1b"
+    },
+    {
+      "bytes": 18125,
+      "mode": "100644",
+      "path": "src/codex-integration.ts",
+      "sha256": "d4495eaf806c25adfd8af7a85e581168c2abc544a08da2c1a02c2e66fc465182"
+    },
+    {
+      "bytes": 19071,
+      "mode": "100644",
+      "path": "src/config.ts",
+      "sha256": "1e4d352a395fb364d26348514e53e763387414d7d8e589197d30c91a38715b30"
+    },
+    {
+      "bytes": 18433,
+      "mode": "100644",
+      "path": "src/dev-chat/cli.ts",
+      "sha256": "585209471c4407e78bdf3448637307ac6d2ad2fc0f8b393b52356aba3234e173"
+    },
+    {
+      "bytes": 188,
+      "mode": "100644",
+      "path": "src/dev-chat/constants.ts",
+      "sha256": "9283b1e0cb36794d4b3adb9f08fdaf667a1bc0600b130fc026ec82608ad77389"
+    },
+    {
+      "bytes": 24902,
+      "mode": "100644",
+      "path": "src/dev-chat/driver.ts",
+      "sha256": "cbea32072b74ceaab303dbf6af109f611559a180bb1f8f06a118dff6bc4402ab"
+    },
+    {
+      "bytes": 8568,
+      "mode": "100644",
+      "path": "src/dev-chat/profile.ts",
+      "sha256": "60de41e7b2b46b4a744acf609fd4dbf2c521c3d743de3acd40713356e7da630d"
+    },
+    {
+      "bytes": 11507,
+      "mode": "100644",
+      "path": "src/dev-chat/session.ts",
+      "sha256": "bf2dbca6cfb4b2106515802bab1d6a49e5b078ff8cf87c32c8dba78e5f01bc75"
+    },
+    {
+      "bytes": 1751,
+      "mode": "100644",
+      "path": "src/dev-chat/transport.ts",
+      "sha256": "88c9ccb3d05642765e2115087b96f20018011590eb09b40e1e7424e49955f44b"
+    },
+    {
+      "bytes": 10682,
+      "mode": "100644",
+      "path": "src/doctor.ts",
+      "sha256": "24747fdee014dcdb0748a94d22f40fd80d61db458e59d3daf927dadef0b88f6d"
+    },
+    {
+      "bytes": 1378,
+      "mode": "100644",
+      "path": "src/event-queue.ts",
+      "sha256": "21f3be62898aeb317e785e128c2c325b2c6942ab552f82077d0c121c7a73fb88"
+    },
+    {
+      "bytes": 1313,
+      "mode": "100644",
+      "path": "src/http-body.ts",
+      "sha256": "de03e4dd84d4732b9d1c6a7fa448bef6b318b50e3ef3b4a8b826896ae6189400"
+    },
+    {
+      "bytes": 17966,
+      "mode": "100644",
+      "path": "src/launcher-browser-host.ts",
+      "sha256": "b05ecb81c31bf075fd797c2838a7ba06f6a2655da833499c6b366bae50822695"
+    },
+    {
+      "bytes": 10299,
+      "mode": "100644",
+      "path": "src/lib/errors.ts",
+      "sha256": "1e9ecf1edffbe63d1c190bc060639bd394596253eb3ff809d523e229232d5939"
+    },
+    {
+      "bytes": 1387,
+      "mode": "100644",
+      "path": "src/lib/token-estimate.ts",
+      "sha256": "ee52458858218eac6d9f012c1cec2955f4c04e14ad176851905c99f9942a2727"
+    },
+    {
+      "bytes": 9289,
+      "mode": "100644",
+      "path": "src/model-catalog.ts",
+      "sha256": "a41bbe933c6d774f02e035348cf5829e5085d9859cebc5ff1af547799a461162"
+    },
+    {
+      "bytes": 4608,
+      "mode": "100644",
+      "path": "src/native-passthrough.ts",
+      "sha256": "68b69128cc635a95053cd9bacca3972b0d98bba36acd6b804fc2a31df1028ce4"
+    },
+    {
+      "bytes": 1567,
+      "mode": "100644",
+      "path": "src/process.ts",
+      "sha256": "788126f540921897b9d978af25b8b4de992ec2b088d1cb908c2ea1b330fc3e6a"
+    },
+    {
+      "bytes": 9285,
+      "mode": "100644",
+      "path": "src/responses/compaction.ts",
+      "sha256": "9c5cc99a1b180ceb876f6e2e66fb9d00f6d964306dc2d10b4dbc8c4dd9243fbe"
+    },
+    {
+      "bytes": 28417,
+      "mode": "100644",
+      "path": "src/responses/parser.ts",
+      "sha256": "103bb4bf405cb48d473af05938e4a9b5b522790f8c826b4d4d669d91ea7bcf33"
+    },
+    {
+      "bytes": 2200,
+      "mode": "100644",
+      "path": "src/responses/reasoning-envelope.ts",
+      "sha256": "5df8453122d8816358a013b6b96d4e53a0d2d3820a741754fc68622feebc3fe8"
+    },
+    {
+      "bytes": 7083,
+      "mode": "100644",
+      "path": "src/responses/schema.ts",
+      "sha256": "128935e7ba5d7f0b703fe92777dde216a7e56a58ba7e07125ab49959a5e0a780"
+    },
+    {
+      "bytes": 9747,
+      "mode": "100644",
+      "path": "src/responses/state.ts",
+      "sha256": "b432b1d1beb54877a74f28e6ec0f951ed548a3c5fffe5d1ef4c3f02b56102c0b"
+    },
+    {
+      "bytes": 32964,
+      "mode": "100644",
+      "path": "src/server.ts",
+      "sha256": "49817961c323aef13639a90b12f51da7da7f2649f55dbfd923a0e583b3b43ffc"
+    },
+    {
+      "bytes": 10203,
+      "mode": "100644",
+      "path": "src/service.ts",
+      "sha256": "cc9f4dd9446546c4dd96f5b438ff2c0289d02a536a263d54246784f1a8cbf5cc"
+    },
+    {
+      "bytes": 21648,
+      "mode": "100644",
+      "path": "src/setup.ts",
+      "sha256": "42c7e3baea6106049c3acad4bdf48af3b9554be16e9bac74fdd87273cbe071f3"
+    },
+    {
+      "bytes": 790,
+      "mode": "100644",
+      "path": "src/stall-timeout.ts",
+      "sha256": "abd4f8883bf90e2e84495a72a0cd59ce2b2491416396f9ac01e075fef164a0de"
+    },
+    {
+      "bytes": 5604,
+      "mode": "100644",
+      "path": "src/tunnel-service.ts",
+      "sha256": "68ee49353a0bc1a5e4d8d6d6b6ee5e148fc89cd64d602d7307cc389c0fcb8511"
+    },
+    {
+      "bytes": 17082,
+      "mode": "100644",
+      "path": "src/tunnel.ts",
+      "sha256": "bba19af8c646645dc48f31b5f6463acc20f17b4098abbf7d891af40c1c8a8973"
+    },
+    {
+      "bytes": 134,
+      "mode": "100644",
+      "path": "src/turndown-plugin-gfm.d.ts",
+      "sha256": "ea990b5626ea8873e7b47591225d19b6b4c3816331cd5fc4980118779768bfd5"
+    },
+    {
+      "bytes": 10089,
+      "mode": "100644",
+      "path": "src/types.ts",
+      "sha256": "def335bcfbd25d23c0e2177a2364131017431a2452153609c82607e0b51cfee5"
+    },
+    {
+      "bytes": 545,
+      "mode": "100644",
+      "path": "src/usage/totals.ts",
+      "sha256": "c2f05d79c896c9719dade24b0d31f2824abf86e7e77aacb3843f7fd32d2d8c13"
+    },
+    {
+      "bytes": 32,
+      "mode": "100644",
+      "path": "src/version.ts",
+      "sha256": "5a57fba51ad9415d08de2d3a935a83603e21e769caf616590d3fbe50fadb8b8e"
+    },
+    {
+      "bytes": 2685,
+      "mode": "100644",
+      "path": "tests/bridge-collaboration.test.ts",
+      "sha256": "bce12fe5ad2faeb9621e940cfd374e610c8b6198e81e7ad2735584590d51d066"
+    },
+    {
+      "bytes": 1768,
+      "mode": "100644",
+      "path": "tests/bridge-platform.test.ts",
+      "sha256": "1eda67229ab8b33fbdf6087b3142e0d8efe9f0d8b6e5e3c376f732f46ef86bdd"
+    },
+    {
+      "bytes": 2592,
+      "mode": "100644",
+      "path": "tests/browser-login.test.ts",
+      "sha256": "2ad6561883cc796467c2df13ad912baa9af7afee67127f5d8c72f2332c2fa45d"
+    },
+    {
+      "bytes": 87551,
+      "mode": "100644",
+      "path": "tests/browser-worker-contract.test.ts",
+      "sha256": "da97e9cb1eff63aa049da212e9d45565f5a371867cf4a06878b5e0460e4382b7"
+    },
+    {
+      "bytes": 4168,
+      "mode": "100644",
+      "path": "tests/chatgpt-session.test.ts",
+      "sha256": "58c6412418f43b9435fcfd1c4618a7b3a0fad5e50c144d677e211b128403c24a"
+    },
+    {
+      "bytes": 123853,
+      "mode": "100644",
+      "path": "tests/chatgpt-web-harness.test.ts",
+      "sha256": "f2a5517ed5d1dce3f7c313c2e475cfafdcb3b6aa68849d9607018933bc510bbc"
+    },
+    {
+      "bytes": 9115,
+      "mode": "100644",
+      "path": "tests/chatgpt-web-models.test.ts",
+      "sha256": "3aea830cd3ab103db1d0f41375ecf2c491aeb700289720b529a92e1f85728bd2"
+    },
+    {
+      "bytes": 827,
+      "mode": "100644",
+      "path": "tests/chatgpt-web-usage.test.ts",
+      "sha256": "c9c1a53a696f6fae73c052dbfa29fb2d4b33a448fee884e094ad060b01d2be7d"
+    },
+    {
+      "bytes": 13042,
+      "mode": "100644",
+      "path": "tests/cli.test.ts",
+      "sha256": "00928491388faee7992d4f79b5bc61a56e6c077053c41f40e6c139debb7de40a"
+    },
+    {
+      "bytes": 25628,
+      "mode": "100644",
+      "path": "tests/codex-integration.test.ts",
+      "sha256": "2e8b0d905d26b96df3e460e9fa9feeb1de6444eeec827ec423f6cf4e009b3168"
+    },
+    {
+      "bytes": 2736,
+      "mode": "100644",
+      "path": "tests/compaction-v1.test.ts",
+      "sha256": "f5f4bac67d37a97a8cd99104d8c8480ea29148cd2cd9a8d0cd9834b55c57f2b9"
+    },
+    {
+      "bytes": 15916,
+      "mode": "100644",
+      "path": "tests/dev-chat.test.ts",
+      "sha256": "f9454db5f64f558f524efbd3503d9ce499fc50279b9e071f0970a360c7f593eb"
+    },
+    {
+      "bytes": 4369,
+      "mode": "100644",
+      "path": "tests/dev-profile.test.ts",
+      "sha256": "42a0e2a8b4037248ecd84ca439fbce8338ffcfac63f63c6d2e39f1c347fc8948"
+    },
+    {
+      "bytes": 23631,
+      "mode": "100644",
+      "path": "tests/environment.test.ts",
+      "sha256": "a448c9e104b02030622a087d4607a07285c30130d1df1f3856ef73beb65a8d54"
+    },
+    {
+      "bytes": 1085,
+      "mode": "100644",
+      "path": "tests/http-body.test.ts",
+      "sha256": "25f861514628a697f87279e37c8c668619164396dd1b193871ae8768ab41d640"
+    },
+    {
+      "bytes": 13954,
+      "mode": "100644",
+      "path": "tests/launcher-browser-host.test.ts",
+      "sha256": "e6573a5579ea7de3faa5ab1a5b20f63c1f0038e37df8da3e5993a2bbe62c30cf"
+    },
+    {
+      "bytes": 11206,
+      "mode": "100644",
+      "path": "tests/launcher-helper-client.test.ts",
+      "sha256": "6019eefdb6c806aa744d258f78de48fa18397c6839dd1dff842f55a04aa7edd2"
+    },
+    {
+      "bytes": 14157,
+      "mode": "100644",
+      "path": "tests/model-catalog.test.ts",
+      "sha256": "f9282eeec25c72e094a22fc348799f884bd966945b2abe059ebccd115b2280d4"
+    },
+    {
+      "bytes": 2796,
+      "mode": "100644",
+      "path": "tests/model-contract.test.ts",
+      "sha256": "6f5c01deaac26d4b6c9cb842dc509acc0ecfa8b040109dd34ed55bb7c689879b"
+    },
+    {
+      "bytes": 9071,
+      "mode": "100644",
+      "path": "tests/native-passthrough.test.ts",
+      "sha256": "0074dd83591af2af94093ad82cde779efb7c45a5677d6a3d2d900e4e13338bad"
+    },
+    {
+      "bytes": 6758,
+      "mode": "100644",
+      "path": "tests/personalization-connector-preflight.test.ts",
+      "sha256": "ab198f2708fee18f41d5bb97e55e2b97249f31e123ca8bb9c934173bc5175ec4"
+    },
+    {
+      "bytes": 823,
+      "mode": "100644",
+      "path": "tests/process-line-writer.test.ts",
+      "sha256": "cae3020ee9fc54b19a4c5387c06a310da6e11d06ce76c5a857db63f34f9db203"
+    },
+    {
+      "bytes": 25029,
+      "mode": "100644",
+      "path": "tests/prompt-contract.test.ts",
+      "sha256": "7d9bba731185439ac9f219adeafa28e11dee99c941e8eecc3f97b8ba1cf05fce"
+    },
+    {
+      "bytes": 3309,
+      "mode": "100644",
+      "path": "tests/prompt-history-metadata.test.ts",
+      "sha256": "82c27caf85e7bbec7e0808d5a10e58f9545ac0225063ed0704ec5c68270be271"
+    },
+    {
+      "bytes": 3438,
+      "mode": "100644",
+      "path": "tests/responses-lite-tools.test.ts",
+      "sha256": "31f1812adf9655eabdbb9c998512e879f2858fc44133c54a318082c5e863d699"
+    },
+    {
+      "bytes": 33842,
+      "mode": "100644",
+      "path": "tests/retained-compaction.test.ts",
+      "sha256": "d6366e8386a24e105219b15a54093cc50e8d4d1509a0ffa1ec6a3f818e488e4a"
+    },
+    {
+      "bytes": 11983,
+      "mode": "100644",
+      "path": "tests/rolling-checkpoint.test.ts",
+      "sha256": "cd8122f9195b6e746ade32a3c1234f774aa7d65582e7b4dfe315197216324a01"
+    },
+    {
+      "bytes": 7884,
+      "mode": "100644",
+      "path": "tests/runtime-layout.test.ts",
+      "sha256": "7305ed4ae2678568e4f9111c2a13fb662fddb0d484d2ff8c180eb67baddf4105"
+    },
+    {
+      "bytes": 12772,
+      "mode": "100644",
+      "path": "tests/server-compaction.test.ts",
+      "sha256": "3443678cf11e3ff99db62df0f14d99395db8007136a36d2db66e0ae5724a45d3"
+    },
+    {
+      "bytes": 25920,
+      "mode": "100644",
+      "path": "tests/server-lifecycle.test.ts",
+      "sha256": "9b3e41e173bf360ff284caba59ba2237008be783aed30ca36034cf4eb88f1f64"
+    },
+    {
+      "bytes": 5082,
+      "mode": "100644",
+      "path": "tests/server-models.test.ts",
+      "sha256": "988d7eb52cfbea2a3df511449cfa48377eb200096df149acd5d42df95c6a9662"
+    },
+    {
+      "bytes": 1333,
+      "mode": "100644",
+      "path": "tests/server-subagents.test.ts",
+      "sha256": "ce7e181644c24eb95457df58652fe80f9d80573f160e102834f8b00ce4397604"
+    },
+    {
+      "bytes": 1328,
+      "mode": "100644",
+      "path": "tests/service-lifecycle.test.ts",
+      "sha256": "f971f04b9dfa8aa5e70cdae20e5f22f4913067571434d1ec4d7b79ed6cdfa40b"
+    },
+    {
+      "bytes": 1326,
+      "mode": "100644",
+      "path": "tests/setup-lifecycle.test.ts",
+      "sha256": "2a08f86d0390ad6b336104a36afa81a2c5453c8658d38e6446c5fa81cc5bb682"
+    },
+    {
+      "bytes": 1026,
+      "mode": "100644",
+      "path": "tests/token-estimate.test.ts",
+      "sha256": "ffa2b93a46e80d52cc7eb5549d1bd1710cd44bda7c486f68804816be3d297f88"
+    },
+    {
+      "bytes": 6141,
+      "mode": "100644",
+      "path": "tests/tunnel-service.test.ts",
+      "sha256": "a45014a2d9f37085121d1a51059aacf7e8136ba5953fc322c24554e51db60fc4"
+    },
+    {
+      "bytes": 3958,
+      "mode": "100644",
+      "path": "tests/tunnel.test.ts",
+      "sha256": "8c07b53451d26437070d9cc0661ce51a4cd0f52699eaa9075b579ed64d809e2e"
+    },
+    {
+      "bytes": 11503,
+      "mode": "100644",
+      "path": "tests/turn-broker-lifecycle.test.ts",
+      "sha256": "55bf0829d3e7fe754b425c796f0083beb7b470b1e861ccf6e20c6ebd17bf417e"
+    },
+    {
+      "bytes": 273,
+      "mode": "100644",
+      "path": "tsconfig.json",
+      "sha256": "a7be042199d6e05c2441c7184ab6c85152cad6d8baed625963b6390d4a34b133"
+    }
+  ],
+  "license": "MIT",
+  "schema_version": 1,
+  "snapshot": {
+    "canonical_sha256": "90191e670f08d1275074ca095dcdb18092cdab22b2162aecee4287e4cec14006",
+    "file_count": 204,
+    "relative_path": "third_party/codex-chatgpt-web",
+    "total_bytes": 12842678
+  },
+  "source_commit": "34336fb2deb5d17bcf12be74c6573c2fb26ee0ed",
+  "source_repository": "https://github.com/miuuyy/codex-chatgpt-web.git",
+  "source_tree": "fa267931bb203c3c338b3dd971c761477df984b1",
+  "source_version": "4.0.5",
+  "vendor_name": "codex-chatgpt-web"
+}

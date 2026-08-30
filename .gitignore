@@ -1,0 +1,40 @@
+.DS_Store
+.env*
+!.env.example
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+__pycache__/
+*.pyc
+dist/
+build/
+*.egg-info/
+
+# Runtime, agent, task, report, and machine-local state never belong in source history.
+.agent/
+.agents/
+.ai-agent-tools/
+.beads/
+.codegraph/
+reports/codex/
+*.db
+*.sqlite*
+*.log
+*.pid
+*.lock
+!uv.lock
+!third_party/codex-chatgpt-web/bun.lock
+!third_party/codex-chatgpt-web/launcher/bun.lock
+
+# Ephemeral local handoff/upload staging; archived by exact path before removal.
+.bridge-review-upload.*/
+.c0-upload.*/
+.wave3-upload.*/
+
+# Local tool configuration is intentionally separate from the publishable source tree.
+.claude/
+.codex/
+CLAUDE.md
